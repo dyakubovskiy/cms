@@ -1,0 +1,6 @@
+parameters:
+    level: 8
+    paths:
+        - src
+    ignoreErrors:
+        - '#Property .* is never read, only written#'
